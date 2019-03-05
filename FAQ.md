@@ -16,7 +16,7 @@ To enable SFE start the Service in SYSTEM -> STARTUP
 
 To enable Flow Offload check enable Flow Offload in NETWORK -> Firewall
 
-#Missing cake queuing discipline, sqm scripts installed (sqm-scripts, luci-app-sqm) ?
+# Missing cake queuing discipline, sqm scripts installed (sqm-scripts, luci-app-sqm) ?
 
 Go to SYSTEM- > STARTUP
 ENABLE and START SQM
