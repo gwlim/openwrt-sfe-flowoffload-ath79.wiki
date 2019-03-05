@@ -15,3 +15,11 @@ However between SFE and Flow Offload I benchmarked, one is faster on TP-Link WR1
 To enable SFE start the Service in SYSTEM -> STARTUP
 
 To enable Flow Offload check enable Flow Offload in NETWORK -> Firewall
+
+#Missing cake queuing discipline, sqm scripts installed (sqm-scripts, luci-app-sqm) ?
+
+Go to SYSTEM- > STARTUP
+ENABLE and START SQM
+Then go to luci-sqm and choose CAKE
+
+
