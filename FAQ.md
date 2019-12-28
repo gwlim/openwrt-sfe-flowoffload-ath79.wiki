@@ -22,4 +22,7 @@ Go to SYSTEM- > STARTUP
 ENABLE and START SQM
 Then go to luci-sqm and choose CAKE
 
+# Unable to install kernel modules, kernel module loading errors ?
 
+Download and extract the kernel modules included in the firmware folder, upload to the /tmp directory in the router and install from there.
+Due to kernel hardening and optimization options openwrt kmods are not compatible so the compatible kernel modules are included in a tar.gz file.
