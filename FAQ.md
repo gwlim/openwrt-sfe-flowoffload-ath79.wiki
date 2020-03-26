@@ -26,3 +26,11 @@ Then go to luci-sqm and choose CAKE
 
 Download and extract the kernel modules included in the firmware folder, upload to the /tmp directory in the router and install from there.
 Due to kernel hardening and optimization options openwrt kmods are not compatible so the compatible kernel modules are included in a tar.gz file.
+
+# Unable to connect to Wireless?
+
+On older Atheros Wireless Chipset (eg. AR9285,AR9132) , features like 802.11w Management Frame Protection are not supported. 
+If the feature is turned on the Wireless AP will not start. 
+Therefore to be able to use it, 802.11w Management Frame Protection MUST BE DISABLED.
+Unfortunately for WPA3-SAE standard, 802.11w Management Frame Protection is mandatory therefore on older Atheros Hardware  WPA3-SAE cannot be supported
+
