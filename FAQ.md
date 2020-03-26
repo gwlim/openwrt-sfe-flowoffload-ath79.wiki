@@ -32,5 +32,6 @@ Due to kernel hardening and optimization options openwrt kmods are not compatibl
 On older Atheros Wireless Chipset (eg. AR9285,AR9132) , features like 802.11w Management Frame Protection are not supported. 
 If the feature is turned on the Wireless AP will not start. 
 Therefore to be able to use it, 802.11w Management Frame Protection MUST BE DISABLED.
-Unfortunately for WPA3-SAE standard, 802.11w Management Frame Protection is mandatory therefore on older Atheros Hardware  WPA3-SAE cannot be supported
+Unfortunately for WPA3-SAE standard, 802.11w Management Frame Protection is mandatory therefore on older Atheros Hardware  WPA3-SAE cannot be supported.
+If your Wireless Client Device cannot support Management Frame Protection then you cannot use WPA-SAE and the Wireless AP Management Frame Protection must be set to either Optional or Disabled
 
