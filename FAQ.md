@@ -40,3 +40,6 @@ Unfortunately for WPA3-SAE standard, 802.11w Management Frame Protection is mand
 
 If your Wireless Client Device cannot support Management Frame Protection then you cannot use WPA-SAE and the Wireless AP Management Frame Protection must be set to either Optional or Disabled
 
+# DFS Issues
+If you enable DFS on the AP, you may find that some older Wireless AC Devices will refuse to connect to it.
+In that case it would be better not to use DFS channels
